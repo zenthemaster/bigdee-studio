@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BigDee Studio | Spine 2D animation for slot games</title>
+<meta name="description" content="Spine 2D character and symbol animation for slot and casual games. Send your layered drawings, get clean Spine files back. Paid test from $80.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#141a2e;--deep:#0d1222;--ink:#eef2fb;--soft:#b6c0d8;--acc:#7fd3ff;--card:#1d2540;--line:#2c365a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1120px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
+.logo{font:700 22px Outfit,sans-serif;letter-spacing:.2px}.logo b{color:var(--acc)}
+nav a{color:var(--soft);text-decoration:none;margin-left:20px;font-weight:500}nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:Outfit,"Segoe UI",sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,58px)}h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:16px}h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}.soft{color:var(--soft)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-block:30px 60px}
+.stage{position:relative;aspect-ratio:8/11;border-radius:16px;background:radial-gradient(circle at 50% 38%,#6f7fb0 0,#3b4770 42%,#1b2240 80%);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.btn{display:inline-block;font:600 17px/1.2 Inter,sans-serif;padding:14px 22px;border-radius:10px;background:var(--acc);color:#0d1222;text-decoration:none;border:0;cursor:pointer;min-height:48px}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.tog{position:absolute;right:12px;bottom:12px;font:600 14px Inter,sans-serif;padding:8px 12px;border-radius:8px;border:1px solid #ffffff55;background:#0d1222aa;color:#fff;cursor:pointer}
+section{padding-block:56px;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.card{background:var(--card);border-radius:14px;padding:20px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--card);border-radius:14px;padding:20px}
+.steps li::before{content:counter(s);display:block;font:700 30px Outfit,sans-serif;color:var(--acc);margin-bottom:6px}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-family:Outfit,sans-serif;font-weight:500;color:var(--soft)}td b{font-family:Outfit,sans-serif;font-size:19px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.stage2{aspect-ratio:8/11;max-width:440px;width:100%;justify-self:center;background:radial-gradient(circle at 50% 45%,#5d6a8f 0,#2b3456 55%,#1b2240 90%)}
+footer{border-top:1px solid var(--line);padding-block:28px;color:var(--soft);font-size:15px}footer a{color:var(--soft)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media(max-width:820px){.hero,.two{grid-template-columns:minmax(0,1fr)}nav a{margin-left:12px}.stage{max-width:440px;width:100%;margin:0 auto}}
+@media(max-width:460px){nav{display:none}}
+</style></head><body>
+<div class="w">
+<header><div class="logo">BigDee <b>Studio</b></div><nav><a href="#work">Work</a><a href="#prices">Prices</a><a href="#contact">Contact</a></nav></header>
+<div class="hero">
+<div><h1>Spine 2D animation for slot games</h1>
+<p class="soft" style="font-size:19px;margin-top:16px">Send your layered character or symbol drawings. Get clean, game-ready Spine files back: bones, meshes and animations your developers can drop straight in.</p>
+<div class="row"><a class="btn" href="mailto:studio@bigdee.net?subject=Paid%20test">Start with an $80 test</a><a class="btn ghost" href="#work">See the rigs</a></div>
+<p class="soft" style="margin-top:18px;font-size:15px">Live on this page: a real Spine rig playing in your browser.</p></div>
+<div class="stage" id="s1"><canvas id="c1" width="800" height="1100" aria-label="Animated hooded character, a live Spine rig"></canvas><button class="tog" data-k="0">Show bones</button></div>
+</div></div>
+
+<section id="work"><div class="w two">
+<div class="stage stage2" id="s2"><canvas id="c2" width="800" height="1100" aria-label="Animated engineer character, a live Spine rig"></canvas><button class="tog" data-k="1">Show bones</button></div>
+<div><h2>Real rigs, not videos</h2>
+<p>Every character is a Spine skeleton with weighted meshes, so it bends, breathes and blinks in the game at any size, at very small file size.</p>
+<p>Toggle "Show bones" to see the skeleton. These are our own sample characters; your project uses your art.</p></div>
+</div></section>
+
+<section><div class="w"><h2>What you get</h2>
+<div class="grid">
+<div class="card"><h3>Editable Spine project</h3><p class="soft">The .spine file, so your team can change anything later.</p></div>
+<div class="card"><h3>Game-ready exports</h3><p class="soft">JSON or binary skeleton, texture atlas and PNG, matched to your Spine version and engine.</p></div>
+<div class="card"><h3>Picture sheets too</h3><p class="soft">Plain image sequences for any part of your game that does not use Spine.</p></div>
+<div class="card"><h3>Preview video</h3><p class="soft">Every animation as a video, so producers can approve without opening Spine.</p></div>
+</div></div></section>
+
+<section id="how"><div class="w"><h2>How it works</h2>
+<ol class="steps">
+<li><h3>Send a drawing</h3><p class="soft">One layered character or two symbols, as PSD or separate PNG parts.</p></li>
+<li><h3>Paid test, $80</h3><p class="soft">We rig it and animate an idle or a win. Your developers check the files in your game.</p></li>
+<li><h3>Full set</h3><p class="soft">Happy with the test? We quote the full set, and the test fee counts toward it.</p></li>
+</ol></div></section>
+
+<section id="prices"><div class="w"><h2>Prices</h2>
+<div class="tw"><table><thead><tr><th>Package</th><th>What it includes</th><th>Price</th></tr></thead><tbody>
+<tr><td>Paid test</td><td>1 character rig with an idle, or 2 symbols with rest and win</td><td><b>$80</b></td></tr>
+<tr><td>Character, 3 moves</td><td>Rig plus idle and two more animations</td><td><b>$200</b></td></tr>
+<tr><td>Character, 6 moves</td><td>Rig plus idle and five more animations</td><td><b>$450</b></td></tr>
+<tr><td>Symbol set</td><td>10 to 12 symbols with rest, landing and win</td><td><b>from $2,000</b></td></tr>
+<tr><td>Symbols and mascot</td><td>A symbol set plus one character with 6 moves</td><td><b>from $3,500</b></td></tr>
+</tbody></table></div>
+<p class="soft" style="margin-top:14px;font-size:15px">Small jobs are paid upfront; larger sets half upfront, half before the final files. To use Spine files in a game, your studio needs its own Spine licence from Esoteric Software.</p>
+</div></section>
+
+<section><div class="w"><h2>Your art stays yours</h2>
+<p>You keep all rights to your artwork. We never share your files, and we never upload them to any outside tool or service without your written permission. We are happy to sign your NDA.</p></div></section>
+
+<section id="contact"><div class="w"><h2>Start a project</h2>
+<p>Email one drawing and the animations you need. We reply within two working days.</p>
+<div class="row"><a class="btn" href="mailto:studio@bigdee.net">studio@bigdee.net</a></div></div></section>
+
+<footer><div class="w">BigDee Studio · <a href="privacy.html">Privacy</a></div></footer>
+
+<script src="rigs/spine-webgl.js"></script>
+<script>{
+const R=[{c:'c1',f:'nocturne',vw:800,vh:1100,cx:0,y0:20},{c:'c2',f:'boilerplate',vw:880,vh:1210,cx:0,y0:20}],S=[];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+R.forEach((r,i)=>{const cv=document.getElementById(r.c);let ctx,ren;try{ctx=new spine.ManagedWebGLRenderingContext(cv,{alpha:true});ren=new spine.SceneRenderer(cv,ctx,false)}catch(e){return}
+const am=new spine.AssetManager(ctx,'rigs/');am.loadTextureAtlas(r.f+'.atlas.txt');am.loadJson(r.f+'.json');
+const st={sk:null,an:null,t:0,last:null,bones:false,on:true};S[i]=st;
+st.draw=()=>{const g=ctx.gl;g.viewport(0,0,cv.width,cv.height);g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);if(!st.sk)return;ren.camera.setViewport(r.vw,r.vh);ren.camera.position.x=r.cx;ren.camera.position.y=r.y0+r.vh/2;ren.begin();ren.drawSkeleton(st.sk,true);if(st.bones)ren.drawSkeletonDebug(st.sk,true);ren.end()};
+const go=()=>{if(am.hasErrors())return;if(!am.isLoadingComplete())return setTimeout(go,60);const d=new spine.SkeletonJson(new spine.AtlasAttachmentLoader(am.require(r.f+'.atlas.txt'))).readSkeletonData(am.require(r.f+'.json'));st.sk=new spine.Skeleton(d);st.an=d.findAnimation('idle');st.sk.setToSetupPose();st.an.apply(st.sk,0,0,true,null,1,0,0);st.sk.updateWorldTransform(spine.Physics.reset);st.draw()};go();
+new IntersectionObserver(e=>{st.on=e[0].isIntersecting}).observe(cv)});
+let lt=0;function frame(n){const dt=Math.min(.05,(n-(lt||n))/1000);lt=n;if(!still)S.forEach(st=>{if(!st||!st.sk||!st.on)return;const d=st.an.duration,t1=(st.t+dt)%d;st.an.apply(st.sk,st.t,t1,true,null,1,0,0);st.sk.update(dt);st.sk.updateWorldTransform(spine.Physics.update);st.t=t1;st.draw()});requestAnimationFrame(frame)}requestAnimationFrame(frame);
+document.querySelectorAll('.tog').forEach(b=>b.onclick=()=>{const st=S[+b.dataset.k];if(!st)return;st.bones=!st.bones;b.textContent=st.bones?'Hide bones':'Show bones';st.draw()});
+}</script>
+</body></html>
