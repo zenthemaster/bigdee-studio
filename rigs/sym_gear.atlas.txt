@@ -1,0 +1,17 @@
+sym_gear.png
+size:1179,338
+filter:MipMapLinearLinear,Linear
+pma:true
+scale:0.5
+base
+bounds:8,8,322,322
+offsets:31,31,381,381
+centre
+bounds:996,155,175,175
+offsets:2,2,179,179
+flash
+bounds:338,9,321,321
+offsets:2,2,325,325
+ringlight
+bounds:667,9,321,321
+offsets:2,2,325,325
